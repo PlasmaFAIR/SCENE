@@ -4,9 +4,9 @@ contains
   !> Setup GHOST grid file
   subroutine initialise_graphs
     use ghost_interface, only: filnam, filon, paper
-    call paper(1)
-    call filnam('graphs.grd')
     call filon
+    call filnam('graphs.grd')
+    call paper(1)
   end subroutine initialise_graphs
 
   !> Create all of the GHOST graphs
